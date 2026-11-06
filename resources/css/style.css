@@ -6,7 +6,7 @@
 
 html{
     background-color: #ffffff ;
-    color: #555 ;
+    color: lightcyan ;
     font-family: "Righteous", sans-serif;
     font-weight: 400;
     font-style: normal;
@@ -15,14 +15,77 @@ html{
     /* text-rendering: optimizeLegibility; used for fast text running in browser */
 }
 
-.righteous-regular {
-  font-family: "Righteous", sans-serif;
-  font-weight: 400;
-  font-style: normal;
-}
+
 
 .row{
       max-width: 1140px ;
       margin: 0 auto ; 
 }
-  
+
+header{
+    background-image: linear-gradient(rgb(0,0,0,0.7), rgb(0,0,0,0.7)),url('../img/hero2.jpg');
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+}
+
+h1{
+    margin: 0 ;
+    margin-bottom: 20px;
+    padding: 0 ;
+    color: #fff;
+    font-size: 240%;
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    word-spacing: 3px;
+
+}
+
+.hero-text-box{
+    position: absolute;
+    width: 1140px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,50%);
+}
+
+.btn:link,
+.btn:visited{
+    display: inline-block;
+    padding: 10px 30px;
+    text-decoration: none;
+    font-weight: 300;
+    border-radius: 200px;
+    transition: background-color 0.3s, border 0.3s, color 0.3s;
+}
+
+.btn-full:link,
+.btn-full:visited{
+    background-color: #c27f44;
+    color: #fff;
+    margin-right: 25px;
+    border:  1px solid #c27f44;
+}
+
+.btn-ghost:link,
+.btn-ghost:visited{
+    color: #c27f44;
+    border:  1px solid #c27f44;
+}
+
+.btn:hover,
+.btn:active{
+    background-color: #cf6d17 ;
+}
+
+.btn-full:hover,
+.btn-full:active{
+    border: 1px solid #cf6d17;
+}
+
+.btn-ghost:hover,
+.btn-ghost:active{
+    border: 1px solid #cf6d17;
+    color: #fff;
+}

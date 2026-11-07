@@ -35,15 +35,17 @@
      </header>
      <section class="section-feature">
       <div class="row">
-        <h2> Get food fast - Not fast food.</h2>
+        <h2> Get food fast &mdash; Not fast food.</h2>
         <p class="long-copy">
           Lorem ipsum dolor sit amet consectetur, adipisicing elit. 
           Exercitationem molestias voluptatum animi, quae nesciunt temporibus sit non dolorem alias 
-          expedita ad praesentium obcaecati reiciendis consequatur voluptatem mollitia excepturi suscipit rerum.
+          expedita ad praesentium obcaecati reiciendis consequatur voluptatem mollitia excepturi suscipit.
         </p>
       </div>
-      <div class="row">
-        <div class="col span_1_of_4">
+       <div class="row"> 
+        <!--in classes of cols, grid.css defined 1 of 4. that what space it will take -->
+        <div class="col span_1_of_4 box">
+          <ion-icon class="icon-big" name="infinite-outline"></ion-icon>
           <h3>1.Lorem ipsum dolor sit amet consecte</h3>
            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. 
             Facere minima adipisci aspernatur eligendi ab repellat 
@@ -51,7 +53,8 @@
             similique iste commodi, fugit corrupti nostrum.</p>
         </div>
 
-        <div class="col span_2_of_4">
+        <div class="col span_1_of_4 box">
+          <ion-icon class="icon-big" name="alarm-outline"></ion-icon>
           <h3>2.Lorem ipsum dolor sit amet consecte</h3>
            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. 
             Facere minima adipisci aspernatur eligendi ab repellat 
@@ -59,14 +62,16 @@
             similique iste commodi, fugit corrupti nostrum.</p>
         </div>
 
-        <div class="col span_3_of_4">
+        <div class="col span_1_of_4 box">
+          <ion-icon class="icon-big" name="pizza-outline"></ion-icon>
           <h3>3.Lorem ipsum dolor sit amet consecte</h3>
            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. 
             Facere minima adipisci aspernatur eligendi ab repellat 
             </p>
         </div>
 
-        <div class="col span_4_of_4">
+        <div class="col span_1_of_4 box">
+          <ion-icon class="icon-big" name="cart-outline"></ion-icon>
           <h3>4.Lorem ipsum dolor sit amet consecte</h3>
            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. 
             Facere minima adipisci aspernatur eligendi ab repellat 
@@ -75,5 +80,7 @@
         </div>
       </div>
      </section>
+     <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+
 </body>
 </html>

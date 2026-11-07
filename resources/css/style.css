@@ -126,5 +126,8 @@ h1{
     border-radius: 200px;
     padding: 5px;
     color: #cf6d17;
-    
+}
+
+.section-feature{
+    color: black;
 }

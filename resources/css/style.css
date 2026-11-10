@@ -261,10 +261,10 @@ h3{
     color: #c27f44;
     border: 4px solid #c27f44;
     border-radius: 50%;
-    display: inline-block;
     height: 55px;
     width: 55px;
     text-align: center;
+    display: block;
     margin-right: 25px;
     padding: 5px;
     float: left;

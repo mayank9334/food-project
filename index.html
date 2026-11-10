@@ -82,7 +82,7 @@
      </section>
 
      <section class="section-meals">
-      <ul class="meal-showcase">
+      <ul class="meal-showcase clearfix">
         <li>
           <figure class="meal-photo">
             <img src="resources/img/1.jpg" alt="food-image">
@@ -108,7 +108,8 @@
         </li>
       </ul>
 
-      <ul class="meal-showcase">
+      <ul class="meal-showcase clearfix">
+        <!-- clearfix is added to saperate meal section to step section -->
         <li>
           <figure class="meal-photo">
             <img src="resources/img/5.jpg" alt="food-image">
@@ -137,8 +138,32 @@
      </section>
 
      <section class="section-steps">
-      <div class="row"></div>
-      <div class="row"></div>
+      <div class="row">
+        <h2>how it works &mdash; simple as 1,2,3 ... </h2>
+      </div>
+      <div class="row">
+        <div class="col span_1_of_2 steps-box">
+           <img src="resources/img/phone.png" alt="phone-image" class="appscreen">
+        </div>
+        <div class="col span_1_of_2 steps-box">
+          <div class="work-steps">
+             <div>1</div>
+             <p>choose plan that fits best for your need & sign-up today</p>
+          </div>
+
+          <div class="work-steps">
+             <div>2</div>
+             <p>pay for your plan & download the app</p>
+          </div>
+
+          <div class="work-steps">
+             <div>3</div>
+             <p>done ! now start ordering food !! </p>
+          </div>
+          <a href="#" class="btn-app"><img src="resources/img/android.jpg" alt="android"></a>
+          <a href="#" class="btn-app"><img src="resources/img/apple.png" alt="apple"></a>
+        </div>
+      </div>
      </section>
      <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
 

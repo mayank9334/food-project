@@ -5,7 +5,7 @@
 }
 
 html{
-    background-color: #ffffff ;
+    background-color: #cfb3b3 ;
     color: lightcyan ;
     font-family: "Righteous", sans-serif;
     font-weight: 400;
@@ -221,6 +221,64 @@ h3{
     transition: transform 1s, opacity 1s;
 }
 
+.clearfix {zoom:1}
+.clearfix::after{
+    content: '.';
+    clear: both;
+    display: block;
+    height: 0;
+    visibility: hidden;
+}
+
 .section-meals{
     padding: 0;
 }
+
+.work-steps{
+    margin: 50px;
+
+}
+
+.steps-box:first-child{
+    text-align: center;
+    margin-top: 30px;
+    padding-right: 3%;
+}
+
+.steps-box:last-child{
+    padding-left: 3%;
+    margin-top: 70px;
+}
+
+.appscreen{
+    width: 50%;
+    border: #c27f44 solid;
+    border-radius: 15%;
+    box-shadow: 10px 10px 5px #7c7878;
+}
+
+.work-steps div{
+    color: #c27f44;
+    border: 4px solid #c27f44;
+    border-radius: 50%;
+    display: inline-block;
+    height: 55px;
+    width: 55px;
+    text-align: center;
+    margin-right: 25px;
+    padding: 5px;
+    float: left;
+    font-size: 150%;
+}
+
+.work-steps:last-of-type{
+    margin-bottom: 80px;
+}
+
+
+.btn-app img{
+    height: 50px;
+    width: auto;
+    margin-right: 10px;
+}
+

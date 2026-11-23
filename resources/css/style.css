@@ -282,3 +282,12 @@ h3{
     margin-right: 10px;
 }
 
+.box img{
+    margin: 100%;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.city-features{
+    margin-bottom: 5px;
+}

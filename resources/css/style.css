@@ -247,11 +247,11 @@ h3{
 
 .steps-box:last-child{
     padding-left: 3%;
-    margin-top: 70px;
+    margin-top: 30px;
 }
 
 .appscreen{
-    width: 50%;
+    width: 40%;
     border: #c27f44 solid;
     border-radius: 15%;
     box-shadow: 10px 10px 5px #7c7878;
@@ -264,7 +264,7 @@ h3{
     height: 55px;
     width: 55px;
     text-align: center;
-    display: block;
+    display: inline-block;
     margin-right: 25px;
     padding: 5px;
     float: left;
@@ -283,11 +283,33 @@ h3{
 }
 
 .box img{
-    margin: 100%;
+    width: 100%;
     height: auto;
+    margin-bottom: 15px;
+}
+
+.box h3{
+    font-size: 110%;
+    font-weight: 300;
     margin-bottom: 15px;
 }
 
 .city-features{
     margin-bottom: 5px;
+}
+
+.current{
+    margin-top: 80px;
+}
+
+.icon-small{
+    display: inline-block;
+    width: 30px;
+    text-align: center;
+    margin-right: 10px;
+    margin-top: -5px;
+    color: #e67e22;
+    font-size: 120%;
+    vertical-align: middle;
+    line-height: 120%;
 }

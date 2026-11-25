@@ -5,7 +5,7 @@
 }
 
 html{
-    background-color: #cfb3b3 ;
+    background-color: #cebfbf ;
     color: lightcyan ;
     font-family: "Righteous", sans-serif;
     font-weight: 400;
@@ -344,7 +344,7 @@ a:active{
     background-attachment: fixed;
 }
 
-.blockquote{
+blockquote{
     padding: 2%;
     font-style: italic;
     line-height: 145%;
@@ -359,7 +359,7 @@ cite{
 }
 
 cite img{
-    height: 45px;
+    height: 55px;
     border-radius: 50%;
     margin-right: 10px;
     vertical-align: middle;
@@ -372,4 +372,54 @@ blockquote:before{
     position: absolute;
     top: 0;
     left: -3px;
+}
+
+.section-plans{
+    background-color: #556342;
+}
+
+.plan-box{
+    background-color: #a0ad82;
+    border-radius: 5px;
+    width: 90%;
+    margin-left: 5%;
+}
+
+.plan-box div{
+    padding: 15px;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.plan-price{
+    font-size: 300%;
+    margin-bottom: 10px;
+    font-weight: 100;
+    color: #e67e22;
+}
+
+.plan-price-meal{
+    font-size: 80%;
+}
+
+.plan-price span{
+    font-size: 30%;
+    font-weight: 300;
+}
+
+.plan-box ul{
+    list-style: none;
+}
+
+.plan-box ul li{
+    padding: 5px 0;
+}
+
+.plan-box div:last-child{
+    border: 0;
+    text-align: center;
+}
+
+.plan-box div:first-child{
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
 }

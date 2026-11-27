@@ -433,8 +433,8 @@ blockquote:before{
     margin: 0 auto;
 }
 
-input[type:text],
-input[type:email],
+input[type=text],
+input[type=email],
 select,
 textarea{
     width: 100%;
@@ -447,6 +447,33 @@ textarea{
     height: 100%;
 }
 
-input[type:checkbox]{
+input[type=checkbox]{
     margin: 10px 5px 10px 0;
+}
+
+footer{
+    background-color: #333;
+    font-size: 80%;
+    padding: 50px;
+}
+
+.footer-nav{
+    list-style: none;
+    float: left;
+}
+
+.social-link{
+    list-style: none;
+    float: right;
+}
+
+.footer-nav li,
+.social-links li{
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.footer-nav li:last-child,
+.social-links li:last-child{
+    margin: 0;
 }

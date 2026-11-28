@@ -19,10 +19,10 @@
         <div class="row">
           <img src="resources/img/logo.jpg" alt="food_delivery_logo" class="logo">
           <ul class="main-nav">
-          <li><a href="#">food delivery</a></li>
-          <li><a href="#">how it works</a></li>
-          <li><a href="#">our cities</a></li>
-          <li><a href="#">Sign in</a></li>
+          <li><a href="#feature">food delivery</a></li>
+          <li><a href="#hiw">how it works</a></li>
+          <li><a href="#city">our cities</a></li>
+          <li><a href="#signup">Sign in</a></li>
         </ul>
         </div>
         
@@ -30,11 +30,11 @@
       <div class="hero-text-box">
         <h1>goodbye junk food, <br> hello super healthy food.
         </h1>
-        <a href="#" class="btn btn-full"> i'm hungry</a>
-        <a href="#" class="btn btn-ghost">show me more</a>
+        <a href="#plans" class="btn btn-full"> i'm hungry</a>
+        <a href="#feature" class="btn btn-ghost">show me more</a>
       </div>
      </header>
-     <section class="section-feature">
+     <section class="section-feature" id="feature">
       <div class="row">
         <h2> Get food fast &mdash; Not fast food.</h2>
         <p class="long-copy">
@@ -138,7 +138,7 @@
 
      </section>
 
-     <section class="section-steps">
+     <section class="section-steps" id="hiw">
       <div class="row clearfix">
         <h2>how it works &mdash; simple as 1,2,3 ... </h2>
       </div>
@@ -166,7 +166,7 @@
         </div>
       </div>
      </section>
-     <section class="section-cities">
+     <section class="section-cities" id="city">
       <div class="row clearfix">
         <h2>we're currently in these cities</h2>
       </div>
@@ -284,7 +284,7 @@
       </div>
      </section>
 
-     <section class="section-plans">
+     <section class="section-plans" id="plans">
       <div class="row clearfix">
         <h2>start eating healthy today...</h2>
       </div>
@@ -352,7 +352,7 @@
       </div>
      </section>
 
-     <section class="section-form">
+     <section class="section-form" id="signup">
       <div class="row clearfix">
         <h2>we're are happy to hear from you</h2>
       </div>
@@ -446,8 +446,34 @@
       </div>
      </footer>
      <!-- jquery added : -->
-     <script src="https://jquery.com" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+     <script src="https://code.jquery.com/jquery-4.1.0.min.js" integrity="sha256-hjRvPkFLO1JGZFMXGrzdpG6TlsHDyjp4PQeqLWRcMzk=" crossorigin="anonymous"></script>
      <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+     <script>
+$(document).ready(function(){
+  // Add smooth scrolling to all links
+  $("a").on('click', function(event) {
+
+    // Make sure this.hash has a value before overriding default behavior
+    if (this.hash !== "") {
+      // Prevent default anchor click behavior
+      event.preventDefault();
+
+      // Store hash
+      var hash = this.hash;
+
+      // Using jQuery's animate() method to add smooth page scroll
+      // The optional number (800) specifies the number of milliseconds it takes to scroll to the specified area
+      $('html, body').animate({
+        scrollTop: $(hash).offset().top
+      }, 800, function(){
+
+        // Add hash (#) to URL when done scrolling (default click behavior)
+        window.location.hash = hash;
+      });
+    } // End if
+  });
+});
+</script>
 
 </body>
 </html>

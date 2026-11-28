@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>my food project</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Righteous&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="vendors/css/normalize.css" >
@@ -34,7 +35,7 @@
         <a href="#feature" class="btn btn-ghost">show me more</a>
       </div>
      </header>
-     <section class="section-feature" id="feature">
+     <section class="section-feature" id="feature" data-aos="fade-up" data-aos-duration="6000">
       <div class="row">
         <h2> Get food fast &mdash; Not fast food.</h2>
         <p class="long-copy">
@@ -82,7 +83,7 @@
       </div>
      </section>
 
-     <section class="section-meals">
+     <section class="section-meals" data-aos="fade-up" data-aos-duration="6000">
       <ul class="meal-showcase clearfix">
         <li>
           <figure class="meal-photo">
@@ -138,13 +139,13 @@
 
      </section>
 
-     <section class="section-steps" id="hiw">
+     <section class="section-steps" id="hiw" data-aos="fade-up" data-aos-duration="1000">
       <div class="row clearfix">
         <h2>how it works &mdash; simple as 1,2,3 ... </h2>
       </div>
       <div class="row clearfix">
         <div class="col span_1_of_2 steps-box">
-           <img src="resources/img/phone.png" alt="phone-image" class="appscreen">
+           <img data-aos="slide-right" data-aos-duration="1000" src="resources/img/phone.png" alt="phone-image" class="appscreen">
         </div>
         <div class="col span_1_of_2 steps-box">
           <div class="work-steps">
@@ -166,7 +167,7 @@
         </div>
       </div>
      </section>
-     <section class="section-cities" id="city">
+     <section class="section-cities" id="city" data-aos="fade-up" data-aos-duration="6000">
       <div class="row clearfix">
         <h2>we're currently in these cities</h2>
       </div>
@@ -253,7 +254,7 @@
       </div>
      </section>
 
-     <section class="section-testimonials">
+     <section class="section-testimonials" data-aos="fade-up" data-aos-duration="6000">
       <div class="row clearfix">
         <h2>our customers can't live without us...</h2>
       </div>
@@ -284,14 +285,14 @@
       </div>
      </section>
 
-     <section class="section-plans" id="plans">
+     <section class="section-plans" id="plans" data-aos="fade-up" data-aos-duration="6000">
       <div class="row clearfix">
         <h2>start eating healthy today...</h2>
       </div>
       <div class="row clearfix">
         <div class="col span_1_of_3">
           <div class="plan-box">
-            <div>
+            <div data-aos="zoom-in" data-aos-duration="2000">
                 <h3>premium</h3>
                 <p class="plan-price">$399 <span>/ month</span></p>
                 <p class="plan-price-meal">it is only 13.905$ per week</p>
@@ -311,7 +312,7 @@
         </div>
         <div class="col span_1_of_3">
           <div class="plan-box">
-            <div>
+            <div data-aos="zoom-in" data-aos-duration="2000">
                 <h3>pro</h3>
                 <p class="plan-price">$199 <span>/ month</span></p>
                 <p class="plan-price-meal">it is only 10.905$ per week</p>
@@ -331,7 +332,7 @@
         </div>
         <div class="col span_1_of_3">
           <div class="plan-box">
-            <div>
+            <div data-aos="zoom-in" data-aos-duration="2000">
                 <h3>starter</h3>
                 <p class="plan-price">$19 <span>/ meal</span></p>
                 <p class="plan-price-meal">&nbsp;</p>
@@ -352,7 +353,7 @@
       </div>
      </section>
 
-     <section class="section-form" id="signup">
+     <section class="section-form" id="signup" data-aos="fade-up" data-aos-duration="6000">
       <div class="row clearfix">
         <h2>we're are happy to hear from you</h2>
       </div>
@@ -474,6 +475,10 @@ $(document).ready(function(){
   });
 });
 </script>
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
 
 </body>
 </html>

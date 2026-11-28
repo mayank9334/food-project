@@ -462,9 +462,10 @@ footer{
     float: left;
 }
 
-.social-link{
+.social-links{
     list-style: none;
     float: right;
+    
 }
 
 .footer-nav li,
@@ -473,7 +474,48 @@ footer{
     margin-right: 20px;
 }
 
-.footer-nav li:last-child,
-.social-links li:last-child{
-    margin: 0;
+footer p{
+    color: #88888854;
+    text-align: center;
+    font-size: 90%;
+    margin-top: 20px;
+}
+
+.social-links li{
+    color: rgba(0, 0, 0, 0.863);
+}
+
+.footer-nav li a:link,
+.footer-nav li a:visited,
+.social-links li a:link,
+.social-link li a:visited{
+    text-decoration: none;
+    border: 0;
+    color: #888;
+}
+
+.footer-nav li a:hover,
+.footer-nav li a:hover{
+    color: #ddd;
+}
+
+.fb:hover{
+    color: #3b5998;
+}
+
+.insta:hover{
+    color: #C13584;
+}
+
+.twitter:hover{
+    color: #1DA1F2;
+}
+
+.google:hover{
+    color: #dd4b39;
+}
+
+.social-links li a:link,
+.social-link li a:visited{
+    font-size: 180%;
 }
